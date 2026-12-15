@@ -1,4 +1,5 @@
-// Real photographs from Wikimedia Commons, stored as CDN assets. Never add AI-generated images here.
+// Fotografias reais do Wikimedia Commons. A rota __l5e existe apenas no CDN do Lovable;
+// use o redirecionamento público do Commons para as imagens também carregarem localmente.
 import img_bellvitge from "@/assets/news/bellvitge.jpg.asset.json";
 import img_chop from "@/assets/news/chop.jpg.asset.json";
 import img_chuv from "@/assets/news/chuv.jpg.asset.json";
@@ -32,7 +33,13 @@ export interface NewsImage {
   sourceUrl: string;
 }
 
-export const images = {
+function commonsImageUrl(sourceUrl: string): string {
+  const title = new URL(sourceUrl).pathname.split("/wiki/")[1];
+  const filename = decodeURIComponent(title ?? "").replace(/^File:/, "");
+  return `https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/${encodeURIComponent(filename)}&width=1200`;
+}
+
+const imageAssets = {
   "bellvitge": { url: img_bellvitge.url, alt: "Hospital Universitari de Bellvitge, na região de Barcelona", author: "pere prlpz", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Hospital_de_Bellvitge_P1480838.jpg" },
   "chop": { url: img_chop.url, alt: "Children's Hospital of Philadelphia", author: "Jeffrey M. Vinocur", license: "CC BY 2.5", licenseUrl: "https://creativecommons.org/licenses/by/2.5", sourceUrl: "https://commons.wikimedia.org/wiki/File:Children%27s_Hospital_of_Philadelphia.jpg" },
   "chuv": { url: img_chuv.url, alt: "Entrada principal do CHUV, em Lausanne", author: "Odrade123", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Centre_hospitalier_universitaire_vaudois_(CHUV),_entr%C3%A9e_principale.jpg" },
@@ -57,5 +64,12 @@ export const images = {
   "washu": { url: img_washu.url, alt: "Barnes-Jewish Hospital, em St. Louis (EUA)", author: "David Bagely Ebertz", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Barnes-Jewish_Hospital_in_St_Louis.jpg" },
   "who": { url: img_who.url, alt: "Sede da Organização Mundial da Saúde, em Genebra", author: "Yann Forget", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg" },
 } satisfies Record<string, NewsImage>;
+
+export const images = Object.fromEntries(
+  Object.entries(imageAssets).map(([key, image]) => [
+    key,
+    { ...image, url: commonsImageUrl(image.sourceUrl) },
+  ]),
+) as typeof imageAssets;
 
 export type ImageKey = keyof typeof images;

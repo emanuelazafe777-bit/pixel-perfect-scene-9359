@@ -948,4 +948,159 @@ export const articles: Article[] = [
       },
     ],
   },
+  {
+    slug: "invikafusp-alfa-imunoterapia-tumores-resistentes-nih",
+    title: "Imunoterapia experimental estabiliza tumores resistentes em estudo inicial",
+    summary:
+      "Em um grupo de 27 participantes tratado na dose selecionada, a doença não avançou em 16; quatro tiveram redução superior a 30% nos tumores avaliados.",
+    category: "pesquisas-e-descobertas",
+    topic: "Novos tratamentos",
+    date: "2026-10-23",
+    institution: "National Cancer Institute (NIH), Mass General Brigham e Memorial Sloan Kettering",
+    country: "Estados Unidos",
+    stage: "ensaio-clinico",
+    image: null,
+    body: [
+      "O estudo de fase 1/2 avaliou o invikafusp alfa, também chamado invika, em pessoas com tumores sólidos avançados, muitos deles resistentes à imunoterapia padrão. O medicamento foi desenvolvido para estimular seletivamente grupos específicos de células T que combatem tumores.",
+      "Entre os 27 participantes tratados na dose selecionada pelos pesquisadores, 16 (59,3%) não tiveram progressão da doença durante a avaliação relatada. Quatro tiveram redução superior a 30% nos tumores-alvo; em dois casos, havia câncer colorretal metastático resistente a tratamentos anteriores.",
+      "A FDA concedeu ao medicamento designação Fast Track, que pode acelerar sua avaliação. Essa designação não é aprovação: o estudo continua em andamento e os resultados ainda são iniciais.",
+    ],
+    status:
+      "Resultados iniciais de fase 1/2, com 27 participantes na dose selecionada e diferentes tipos de tumor. O medicamento segue em estudo clínico e não é um tratamento aprovado.",
+    sources: [
+      {
+        label: "A precision T-cell therapy stalls treatment-resistant cancers in clinical trial",
+        publisher: "National Institutes of Health (NIH)",
+        url: "https://www.nih.gov/news-events/news-releases/precision-t-cell-therapy-stalls-treatment-resistant-cancers-clinical-trial",
+      },
+      {
+        label: "Bispecific dual T cell agonist invikafusp alfa in solid tumors: the phase 1/2 START-001 trial",
+        publisher: "Nature Medicine",
+        url: "https://www.nature.com/articles/s41591-026-04711-0",
+      },
+    ],
+  },
+  {
+    slug: "interface-ia-monitoramento-epilepsia-pacientes-nih",
+    title: "Sistema de monitoramento de epilepsia aprende com respostas dos pacientes",
+    summary:
+      "Em um estudo hospitalar com 13 pessoas, a colaboração entre pacientes e o sistema reduziu em 80% os alertas falsos de convulsão ao longo do estudo.",
+    category: "tecnologia-hospitalar",
+    topic: "Monitoramento inteligente de pacientes",
+    date: "2026-10-13",
+    institution: "University of Pennsylvania, com financiamento do NIH",
+    country: "Estados Unidos",
+    stage: "ensaio-clinico",
+    image: null,
+    body: [
+      "Pesquisadores conectaram dados de eletroencefalograma em tempo real a uma interface de conversa usada por pessoas internadas para monitoramento de epilepsia. Os participantes podiam perguntar sobre os próprios dados e informar se os alertas correspondiam ao que haviam sentido.",
+      "As 13 pessoas trocaram mais de 1.300 mensagens com o sistema durante a internação. Ele respondeu corretamente a mais de 92% das perguntas avaliadas sobre atividade cerebral; as respostas dos pacientes também ajudaram a ajustar o detector de crises, reduzindo em cerca de 80% os falsos alarmes ao longo do estudo.",
+      "O trabalho foi feito em uma unidade hospitalar por poucos dias. A equipe planeja estudos maiores para avaliar se a abordagem pode funcionar fora do hospital.",
+    ],
+    status:
+      "Estudo de prova de conceito com 13 pacientes em ambiente hospitalar. O sistema ainda precisa ser avaliado em estudos maiores e não é uma ferramenta de uso geral aprovada.",
+    sources: [
+      {
+        label: "Patients engage with epilepsy monitor in real time, improving seizure detection",
+        publisher: "National Institutes of Health (NIH)",
+        url: "https://www.nih.gov/news-events/news-releases/patients-engage-epilepsy-monitor-real-time-improving-seizure-detection",
+      },
+      {
+        label: "Human-AI Collaboration for Co-Managing Epilepsy in Real Time",
+        publisher: "Nature Medicine",
+        url: "https://www.nature.com/articles/s41591-026-04680-4",
+      },
+    ],
+  },
+  {
+    slug: "unidades-moveis-integradas-prevencao-hiv-tratamento-nih",
+    title: "Unidades móveis de saúde foram associadas a menos mortes em ensaio sobre prevenção do HIV",
+    summary:
+      "Em cinco cidades dos EUA, o grupo atendido em unidades móveis teve redução de 71% nas mortes por qualquer causa em comparação com encaminhamento a serviços comunitários.",
+    category: "pesquisas-e-descobertas",
+    topic: "Pesquisas sobre doenças",
+    date: "2026-11-04",
+    institution: "HIV Prevention Trials Network, com financiamento do NIH",
+    country: "Estados Unidos",
+    stage: "ensaio-clinico",
+    image: null,
+    body: [
+      "O ensaio HPTN 094 incluiu 409 adultos sem HIV que injetavam drogas e tinham transtorno por uso de opioides. Em cinco cidades, um grupo recebeu navegação por pares e serviços integrados de prevenção do HIV e tratamento de dependência em unidades móveis; o grupo de comparação recebeu navegação para serviços comunitários.",
+      "Os pesquisadores relataram 71% menos mortes por qualquer causa no grupo das unidades móveis. Não encontraram diferença entre os grupos no uso de PrEP oral diária ou de medicamentos para transtorno por uso de opioides, e destacaram que o resultado de mortalidade precisa ser replicado.",
+      "O estudo sugere que levar serviços até as pessoas pode ajudar a superar barreiras de acesso, mas não demonstra que cada componente isolado da intervenção causou a diferença observada.",
+    ],
+    status:
+      "Ensaio clínico realizado em cinco cidades dos EUA. A redução de mortalidade foi um resultado secundário e os autores pedem replicação; o estudo não encontrou diferença no uso de PrEP ou de medicamentos para opioides.",
+    sources: [
+      {
+        label: "Integrated health service delivery through medical mobile units helped to reduce deaths",
+        publisher: "National Institutes of Health (NIH)",
+        url: "https://www.nih.gov/news-events/news-releases/integrated-health-service-delivery-through-medical-mobile-units-helped-reduce-deaths-among-individuals-risk-hiv-who-also-inject-drugs",
+      },
+      {
+        label: "Mobile Units for Integrated Addiction and Prevention Services for People Who Inject Drugs",
+        publisher: "JAMA Psychiatry",
+        url: "https://doi.org/10.1001/jamapsychiatry.2026.3644",
+      },
+    ],
+  },
+  {
+    slug: "daraxonrasib-aprovado-cancer-pancreatico-metastatico-fda",
+    title: "FDA aprova terapia-alvo para adultos com câncer pancreático metastático",
+    summary:
+      "No ensaio que embasou a decisão, a sobrevida mediana foi de 13,2 meses com daraxonrasib e 6,7 meses com quimioterapia padrão.",
+    category: "pesquisas-e-descobertas",
+    topic: "Novos tratamentos",
+    date: "2026-08-26",
+    institution: "U.S. Food and Drug Administration (FDA)",
+    country: "Estados Unidos",
+    stage: "aprovado",
+    image: null,
+    body: [
+      "A FDA aprovou o daraxonrasib (Rasonque) para adultos com adenocarcinoma pancreático metastático que já receberam ao menos uma terapia sistêmica, ou que não são candidatos a combinações de múltiplos medicamentos.",
+      "A decisão se baseou no estudo randomizado RASolute 302, com 500 participantes. Na população total, a sobrevida mediana foi de 13,2 meses no grupo que recebeu daraxonrasib e de 6,7 meses no grupo de quimioterapia escolhida pelo médico; a FDA também observou melhora na sobrevida sem progressão e na resposta tumoral.",
+      "A aprovação é da FDA e se aplica à indicação descrita nos Estados Unidos. A disponibilidade e as decisões regulatórias podem variar em outros países.",
+    ],
+    status:
+      "Aprovado pela FDA dos Estados Unidos para uma indicação específica em adultos com doença metastática. A aprovação não significa que o medicamento esteja automaticamente disponível ou aprovado em outros países.",
+    sources: [
+      {
+        label: "FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma",
+        publisher: "U.S. Food and Drug Administration (FDA)",
+        url: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma",
+      },
+    ],
+  },
+  {
+    slug: "paxlovid-nao-melhora-sintomas-covid-longa-ensaio-recouver",
+    title: "Ensaio clínico não encontrou melhora da covid longa com antiviral por até 25 dias",
+    summary:
+      "Entre 959 adultos acompanhados em 69 centros, nirmatrelvir com ritonavir não melhorou os sintomas em comparação com placebo.",
+    category: "pesquisas-e-descobertas",
+    topic: "Ensaios clínicos",
+    date: "2026-09-29",
+    institution: "RECOVER-VITAL, iniciativa financiada pelo NIH",
+    country: "Estados Unidos",
+    stage: "ensaio-clinico",
+    image: null,
+    body: [
+      "O ensaio RECOVER-VITAL avaliou 959 adultos com covid longa em 69 centros nos Estados Unidos. Os participantes foram agrupados conforme o principal perfil de sintomas — cognitivos, de regulação autonômica ou de intolerância ao exercício — e distribuídos aleatoriamente entre os grupos de tratamento.",
+      "O estudo comparou esquemas de nirmatrelvir com ritonavir por 15 ou 25 dias com placebo. Os sintomas melhoraram em ritmo semelhante nos grupos, sem benefício mensurável do antiviral nos perfis avaliados; os pesquisadores também não identificaram novos sinais de segurança relevantes.",
+      "O resultado não responde se outros tratamentos podem ajudar subgrupos de pacientes. Os pesquisadores ainda analisam amostras para investigar se a persistência viral pode estar relacionada à resposta de algumas pessoas.",
+    ],
+    status:
+      "Ensaio de fase 2, randomizado e controlado por placebo, com 959 participantes. Não encontrou benefício do nirmatrelvir com ritonavir para os sintomas avaliados; outras hipóteses e tratamentos continuam em estudo.",
+    sources: [
+      {
+        label: "Antiviral drug did not improve Long COVID symptoms",
+        publisher: "National Institutes of Health (NIH)",
+        url: "https://www.nih.gov/news-events/nih-research-matters/antiviral-drug-did-not-improve-long-covid-symptoms",
+      },
+      {
+        label: "Nirmatrelvir–ritonavir targeting viral persistence in post-COVID-19 condition (RECOVER-VITAL)",
+        publisher: "The Lancet Infectious Diseases",
+        url: "https://doi.org/10.1016/S1473-3099(26)00406-8",
+      },
+    ],
+  },
 ];
